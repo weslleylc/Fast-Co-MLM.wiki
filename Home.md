@@ -1,1 +1,1 @@
-Welcome to the Fast-Co-MLM wiki!
+Esta wiki serve para apresentar as funcionalidades das biblioteca Fast CoMLM. Para exemplos e tutoriais mais detalhados, bem como o suporte teórico necessário por favor verifique o seguinte [link](http://www.mdcc.ufc.br/teses-e-dissertacoes/doc_view/333-252-weslley-lioba-caldas).
